@@ -1,0 +1,75 @@
+{
+  "source": "voicebox:http://127.0.0.1:17493",
+  "default_language": "Chinese",
+  "roles": {
+    "旁白": {
+      "type": "clone",
+      "ref_audio": "refs/男声4_9e91b976.wav",
+      "ref_text": "有些日子很安静，但安静也是一种陪伴。你好，我是Even，我的声音温柔自然，适合配音中文有声书和语言教学类内容，稳定清晰、节奏平稳。如果你需要一个稳定可靠的中文男声，我愿意用声音为你表达，谢谢您的收听。",
+      "language": "zh",
+      "track": 0,
+      "default_instruct": "旁白，温柔自然、稳定清晰、节奏平稳",
+      "voicebox_profile_id": "dffbbf0a-d543-4d4f-95f0-90cbbc90ead1"
+    },
+    "男声4": {
+      "type": "clone",
+      "ref_audio": "refs/男声4_9e91b976.wav",
+      "ref_text": "有些日子很安静，但安静也是一种陪伴。你好，我是Even，我的声音温柔自然，适合配音中文有声书和语言教学类内容，稳定清晰、节奏平稳。如果你需要一个稳定可靠的中文男声，我愿意用声音为你表达，谢谢您的收听。",
+      "language": "zh",
+      "track": 0,
+      "default_instruct": "旁白",
+      "voicebox_profile_id": "dffbbf0a-d543-4d4f-95f0-90cbbc90ead1"
+    },
+    "男声3": {
+      "type": "clone",
+      "ref_audio": "refs/男声3_9ff8a490.wav",
+      "ref_text": "大叫好我是星河，欢迎来到这里。也感谢你的聆听。我的声音自然放松，听感舒适，富有层次，能够轻松驾驭对话、聊天交流、AI助手、博客以及轻松的内容分享，希望无论是在工作学习还是休息的时候，我的声音都能陪伴你，让每一次交流都更加轻松真实。",
+      "language": "zh",
+      "track": 1,
+      "default_instruct": "沉稳男声",
+      "voicebox_profile_id": "b7da608b-cbcc-4160-8be5-69affadf77bd"
+    },
+    "男声2": {
+      "type": "clone",
+      "ref_audio": "refs/男声2_895525e8.wav",
+      "ref_text": "不公平本身就是一种公平，没有对错，或许只有坦然接受这个客观现实，才是解锁阶级牢笼的唯一一把钥匙，让我们在这个时代，用AI这个平权工具实现财富自由，最终成为你想成为的那个人吧。",
+      "language": "zh",
+      "track": 2,
+      "default_instruct": "A clear, upbeat, and approachable voice with a polished, modern tone. Accent-free and perfectly suited for educational v",
+      "voicebox_profile_id": "27793d72-ed2f-40fc-ad58-625b147dc31d"
+    },
+    "男声1": {
+      "type": "preset",
+      "speaker": "Uncle_Fu",
+      "language": "zh",
+      "track": 3,
+      "default_instruct": "苍老男声",
+      "voicebox_profile_id": "0ead86f3-8611-4328-80e8-9fa06f2dd9a4"
+    },
+    "女声1": {
+      "type": "preset",
+      "speaker": "Vivian",
+      "language": "zh",
+      "track": 4,
+      "default_instruct": "Confident, cute, and slightly feisty (female)",
+      "voicebox_profile_id": "047ed98a-9413-43ef-8199-aeb208df07d4"
+    },
+    "女声2": {
+      "type": "preset",
+      "speaker": "Serena",
+      "language": "zh",
+      "track": 5,
+      "default_instruct": "灵动女声",
+      "voicebox_profile_id": "952b3b73-5595-4602-94ee-3a0027d5ea02"
+    },
+    "yoyo": {
+      "type": "clone",
+      "ref_audio": "refs/yoyo_b43ac347.wav",
+      "ref_text": "大家好。清晨，我打开窗户，让凉爽的风吹进房间。街上传来脚步声，树上的小鸟也叫了起来。我倒了一杯温水，坐下来想了想今天要做的事。现在，我准备开始新的一天。",
+      "language": "zh",
+      "track": 6,
+      "default_instruct": "",
+      "voicebox_profile_id": "6d568e9a-c430-490d-9899-eb479e2f551b"
+    }
+  }
+}
